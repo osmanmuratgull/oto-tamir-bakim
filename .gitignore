@@ -1,0 +1,8 @@
+config/config.local.php
+storage/
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
+!uploads/araclar/
+uploads/araclar/*
+!uploads/araclar/.gitkeep

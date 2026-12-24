@@ -1,0 +1,11 @@
+Options -Indexes
+
+# İç klasörlere ve yapılandırma dosyalarına doğrudan erişimi engelle
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(config|sql|storage|tools)(/|$) - [F,L]
+</IfModule>
+
+<FilesMatch "\.(sql|log|ps1|bat|md|lock|example\.php)$">
+  Require all denied
+</FilesMatch>

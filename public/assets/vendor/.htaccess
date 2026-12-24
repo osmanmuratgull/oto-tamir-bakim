@@ -1,0 +1,8 @@
+# Dil verisi (.gz) tarayıcı tarafından açılmasın; Tesseract kendisi açar.
+<IfModule mod_mime.c>
+  RemoveEncoding .gz
+  AddType application/octet-stream .gz
+</IfModule>
+<IfModule mod_headers.c>
+  Header set Cache-Control "public, max-age=2592000"
+</IfModule>
